@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Profile</title>
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+
+            .dark-mode {
+                background-color: #121212;
+                color: white;
+            }
+
+            button {
+                padding: 8px 12px;
+                margin: 10px;
+                cursor: pointer;
+            }
+    </style>
+
+    
+</head>
+
+<body>
+
+    <!-- Simple Navigation -->
+    <button id="themeBtn">Dark Mode</button>
+    <div>
+        <h2>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+        </h2>
+    </div>
+
+    <hr>
+
+    <!-- 2-Column Layout -->
+    <table>
+        <tr>
+
+            <!-- LEFT COLUMN -->
+            <td>
+                <div id="home">
+                    <img id="profileImg" src="https://uploads.onecompiler.io/444vcrsst/444vbwb7w/Media.jfif" width="150" height="150" alt="Profile Image">
+                    <br><br>
+
+                    <h2>
+                        Balando, Eugene Vincent M.
+                    </h2>
+
+                    <span id="jobTitle">IT-245 BSIT-MI Student</span>
+		    <br>
+                    <button id="editJobBtn">Edit Job Title</button>
+                </div>
+
+                <hr>
+
+                <div>
+                    <h3>Contact</h3>
+                    <p>
+                        Email: balandoem@students.nufairview.edu.ph
+                    </p>
+                    <p>
+                        Contact no.: +639*********/+639*********
+                    </p>
+                </div>
+
+                <hr>
+
+                <div>
+		<button id="toggleSkillsBtn">Hide Skills</button>
+		<div id="skillsSection">
+
+                    <h3>Skills</h3>
+                    <dl>
+                        <dt>Frontend</dt>
+                        <ul>
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                        </ul>
+                    </dl>
+                </div>
+
+                <dl>
+                    <dt>Culinary</dt>
+                    <ul>
+                        <li>Cooking</li>
+                        <li>Butchering</li>
+                    </ul>
+                </dl>
+            </td>
+
+            <!-- RIGHT COLUMN -->
+            <td>
+                <div id="about">
+                    <h2>About Me</h2>
+                </div>
+
+                <div>
+                    <h3>Experiences</h3>
+
+                    <dl>Hands-on Labs</dl>
+                    <ul>
+                        <li>
+                            Setting up virtual machines, installing operating systems,
+                            and configuring networks.
+                        </li>
+                        <li>
+                            Practicing SQL queries, database design, and web development projects.
+                        </li>
+                    </ul>
+
+                    <div>
+                        <dl>Academic works</dl>
+                        <ul>
+                            <li>
+                                Setting up virtual machines, installing operating systems,
+                                and configuring networks.
+                            </li>
+                            <li>
+                                Practicing SQL queries, database design, and web development projects.
+                            </li>
+                        </ul>
+
+                        <dl>Research</dl>
+                        <ul>
+                            <li>
+                                Writing papers on emerging technologies like AI,
+                                blockchain, or cloud computing.
+                            </li>
+                            <li>
+                                Exploring ethical issues in IT (privacy, Data Analysis,
+                                digital rights).
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div>
+                    <h3>Hello there</h3>
+                    <p>
+                        My name is Eugene Vincent M. Balando, your typical IT student,
+                        the kind who thinks “Hello World” is a perfectly valid conversation
+                        starter and believes Ctrl+C and Ctrl+V are life skills.
+                        I spend my days lazying around, caffeine, and the eternal mystery
+                        of why the Wi-Fi only breaks down right before deadlines.
+                    </p>
+                </div>
+
+                <hr>
+
+                <div>
+                    <h3>Favorite sites</h3>
+
+                    <a href="https://www.discord.com">Discord</a>
+                    <p></p>
+
+                    <a href="https://www.facebook.com">Facebook</a>
+                    <p></p>
+
+                    <a href="https://www.X.com">Twitter(X)</a>
+                </div>
+
+                <hr>
+
+                <div>
+                    <h2>Message Me</h2>
+
+                    <form action="submit" method="post">
+			<p>
+    			Name:<br>
+    				<input type="text" id="nameField" name="name">
+			</p>
+
+			<p>
+    			Email:<br>
+    				<input type="email" id="emailField" name="email">
+			</p>
+
+                        <p>
+			Message:<br>
+				<textarea id="msgBox" maxlength="200"></textarea>
+			</p>
+
+			<p>
+    				Characters left: <span id="counter">200</span>
+			</p>
+			
+				<input type="submit" value="Send" onclick="return validateForm()">
+                    </form>
+                </div>
+            </td>
+
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- FOOTER ->
+    <div>
+        <p>
+            <center>
+                <strong>WebProg - Web Programming 2025</strong>
+		<p id="dateDisplay"><center></center></p>
+            </center>
+        </p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+nav a {
+    color: #0044cc;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #0044cc;
+    border-radius: 5px;
+}
+
+.columns {
+    display: flex;
+    gap: 30px;
+}
+
+.left-column, .right-column {
+    width: 50%;
+}
+
+#home img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #0044cc;
+}
+
+#home h2 {
+    margin: 10px 0 5px;
+    font-size: 22px;
+}
+
+.job-title, span {
+    font-size: 14px;
+    color: #666;
+    font-style: italic;
+}
+
+#home + hr + div p,
+#home + hr + div a {
+    font-size: 14px;
+    margin: 5px 0;
+    color: #333;
+}
+
+.skills-section ul {
+    background-color: #f2f6ff;
+    padding: 10px 15px;
+    border: 1px solid #c9d7ff;
+    border-radius: 6px;
+    list-style: square;
+}
+
+#about + div + div p {
+    line-height: 1.6;
+    text-align: justify;
+    margin: 10px 5px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+form input[type="submit"] {
+    width: 100%;
+    background-color: #0044cc;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background-color: #0033aa;
+}
+
+footer {
+    text-align: center;
+   	background-color: #0044cc;
+    color: white;
+    padding: 10px 0;
+    margin-top: 20px;
+}
